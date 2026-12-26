@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this proof or verification code, please cite it as below."
+title: "A Uniform Open PEPS Parent Gap Does Not Force Relative Boundary Factorization (PC-7693)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc7693-peps-gap-non-factorization-counterexample"
